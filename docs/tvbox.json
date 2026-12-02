@@ -894,16 +894,7 @@
    "api": "https://ys.cxkjg.cn/api/provide/vod?source=4118858385",
    "filterable": 1,
    "key": "source_4118858385",
-   "name": "📡 无广",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=1016684692",
-   "filterable": 1,
-   "key": "source_1016684692",
-   "name": "📡 速博",
+   "name": "📡 无广有点卡",
    "quickSearch": 1,
    "searchable": 1,
    "type": 1
@@ -922,6 +913,15 @@
    "filterable": 1,
    "key": "source_4247318859",
    "name": "📡 光速",
+   "quickSearch": 1,
+   "searchable": 1,
+   "type": 1
+  },
+  {
+   "api": "https://ys.cxkjg.cn/api/provide/vod?source=3764664296",
+   "filterable": 1,
+   "key": "source_3764664296",
+   "name": "📡 速播",
    "quickSearch": 1,
    "searchable": 1,
    "type": 1
