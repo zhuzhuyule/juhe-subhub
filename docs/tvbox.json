@@ -1,9 +1,9 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/b8dd1a2814d9e09181f679d3ef09eb6e.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg",
  "sites": [
   {
    "key": "点我切源",
-   "name": "片单┃ <修复夸父扫码>",
+   "name": "片单┃ <Fix瓜子>",
    "type": 3,
    "api": "csp_DouDouGuard",
    "indexs": 1,
@@ -264,28 +264,17 @@
    "timeout": 10,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 0
+   "changeable": 1
   },
   {
-   "key": "奥特",
-   "name": "🏝奥特┃多线",
+   "key": "皮蛋",
+   "name": "🏝皮蛋┃多线",
    "type": 3,
-   "api": "csp_AueteGuard",
+   "api": "csp_PianDiGuard",
    "timeout": 10,
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1
-  },
-  {
-   "key": "新6V",
-   "name": "🧲新6V┃磁力",
-   "type": 3,
-   "api": "csp_SixVGuard",
-   "timeout": 10,
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "https://www.xb6v.com/"
   },
   {
    "key": "AiDj",
@@ -301,6 +290,17 @@
    "quickSearch": 1,
    "searchable": 1,
    "changeable": 0
+  },
+  {
+   "key": "新6V",
+   "name": "🧲新6V┃磁力",
+   "type": 3,
+   "api": "csp_SixVGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "https://www.xb6v.com/"
   },
   {
    "key": "Dm84",
