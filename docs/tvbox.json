@@ -1,9 +1,9 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg",
  "sites": [
   {
    "key": "点我切源",
-   "name": "片单┃ <Fix瓜子>",
+   "name": "片单┃ <Fix AI>",
    "type": 3,
    "api": "csp_DouDouGuard",
    "indexs": 1,
@@ -34,7 +34,7 @@
    "timeout": 30,
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1,
+   "changeable": 0,
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    }
