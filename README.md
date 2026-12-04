@@ -1,5 +1,7 @@
 # juhe-subhub
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1V62BT4K7)
+
 TVBox / FongMi / 影视仓 订阅的**自动检测 + 自动拼装**。每天跑一轮，产出一页可读的体检面板和三个可直接用的订阅地址。
 
 零第三方依赖（Python 3.10+ 标准库），不需要 pip install，不需要数据库。
