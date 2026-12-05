@@ -1,5 +1,5 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/cfb8ff9f5389fddb57223e2e1069e17b.jpg",
  "sites": [
   {
    "key": "点我切源",
@@ -844,87 +844,6 @@
     "ratio": 1
    },
    "ext": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js"
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod",
-   "filterable": 1,
-   "key": "创享影视",
-   "name": "🌟 创享影视",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=2680151544",
-   "filterable": 1,
-   "key": "source_2680151544",
-   "name": "📡 金鹰",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=3848762792",
-   "filterable": 1,
-   "key": "source_3848762792",
-   "name": "📡 闪电",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=1840804598",
-   "filterable": 1,
-   "key": "source_1840804598",
-   "name": "📡 非凡",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=1470828922",
-   "filterable": 1,
-   "key": "source_1470828922",
-   "name": "📡 量子",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=4118858385",
-   "filterable": 1,
-   "key": "source_4118858385",
-   "name": "📡 无广有点卡",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=2761253814",
-   "filterable": 1,
-   "key": "source_2761253814",
-   "name": "📡 红牛",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=4247318859",
-   "filterable": 1,
-   "key": "source_4247318859",
-   "name": "📡 光速",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
-  },
-  {
-   "api": "https://ys.cxkjg.cn/api/provide/vod?source=3764664296",
-   "filterable": 1,
-   "key": "source_3764664296",
-   "name": "📡 速播",
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 1
   },
   {
    "key": "feifan",
@@ -3497,19 +3416,6 @@
    "ua": "okHttp/Mod-1.5.0.0"
   },
   {
-   "name": "Kimentanm",
-   "type": 0,
-   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-   "playerType": 2
-  },
-  {
-   "name": "综合直播",
-   "type": 0,
-   "playerType": 2,
-   "url": "http://193.123.86.190:14888/TV/iptv.php",
-   "ua": "bingcha/1.1 (mianfeifenxiang) "
-  },
-  {
    "name": "Gather「果」",
    "type": 3,
    "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
@@ -3848,26 +3754,6 @@
   }
  ],
  "parses": [
-  {
-   "name": "王",
-   "type": 1,
-   "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
-  },
-  {
-   "name": "二",
-   "type": 1,
-   "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
-  },
-  {
-   "name": "小",
-   "type": 1,
-   "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
-  },
-  {
-   "name": "帅",
-   "type": 1,
-   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
-  },
   {
    "name": "Json聚合",
    "type": 3,
