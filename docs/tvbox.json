@@ -1,9 +1,9 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/cfb8ff9f5389fddb57223e2e1069e17b.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg",
  "sites": [
   {
    "key": "点我切源",
-   "name": "片单┃ <Fix AI>",
+   "name": "片单┃ <修复嘟嘟>",
    "type": 3,
    "api": "csp_DouDouGuard",
    "indexs": 1,
@@ -844,6 +844,74 @@
     "ratio": 1
    },
    "ext": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js"
+  },
+  {
+   "key": "cxys1",
+   "name": "🎬┃创享影视┃全站",
+   "type": 1,
+   "api": "https://cxys1.top/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cxys1_movie",
+   "name": "🎥┃创享影视┃电影",
+   "type": 1,
+   "api": "https://cxys1.top/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "电影",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片"
+   ]
+  },
+  {
+   "key": "cxys1_tv",
+   "name": "📺┃创享影视┃剧集",
+   "type": 1,
+   "api": "https://cxys1.top/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "连续剧",
+    "国产剧",
+    "港台剧",
+    "日韩剧",
+    "欧美剧"
+   ]
+  },
+  {
+   "key": "cxys1_zy",
+   "name": "🎤┃创享影视┃综艺",
+   "type": 1,
+   "api": "https://cxys1.top/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "综艺"
+   ]
+  },
+  {
+   "key": "cxys1_dm",
+   "name": "🎨┃创享影视┃动漫",
+   "type": 1,
+   "api": "https://cxys1.top/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "动漫"
+   ]
   },
   {
    "key": "feifan",
@@ -3416,6 +3484,19 @@
    "ua": "okHttp/Mod-1.5.0.0"
   },
   {
+   "name": "Kimentanm",
+   "type": 0,
+   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "playerType": 2
+  },
+  {
+   "name": "综合直播",
+   "type": 0,
+   "playerType": 2,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "ua": "bingcha/1.1 (mianfeifenxiang) "
+  },
+  {
    "name": "Gather「果」",
    "type": 3,
    "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
@@ -3443,6 +3524,14 @@
      ]
     }
    ]
+  },
+  {
+   "name": "创享影视直播",
+   "type": 0,
+   "playerType": 1,
+   "url": "https://cxys1.top/static/tvbox/live.m3u",
+   "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
    "name": "平台直播",
@@ -3754,6 +3843,26 @@
   }
  ],
  "parses": [
+  {
+   "name": "王",
+   "type": 1,
+   "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
+  },
+  {
+   "name": "二",
+   "type": 1,
+   "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
+  },
+  {
+   "name": "小",
+   "type": 1,
+   "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
+  },
+  {
+   "name": "帅",
+   "type": 1,
+   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+  },
   {
    "name": "Json聚合",
    "type": 3,
@@ -4114,6 +4223,78 @@
    "name": "夜幕嗅探",
    "type": 0,
    "url": "https://www.yemu.xyz/?url="
+  },
+  {
+   "name": "天下嗅探",
+   "type": 0,
+   "url": "https://jx.jsonplayer.com/player/?=&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "iqiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "yk",
+     "优 酷",
+     "mgtv",
+     "imgo",
+     "芒果"
+    ]
+   }
+  },
+  {
+   "name": "vip嗅探",
+   "type": 0,
+   "url": "https://vip.lianfaka.com/vip/?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒 果",
+     "imgo",
+     "letv",
+     "乐视",
+     "pptv",
+     "PPTV",
+     "sohu",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩"
+    ],
+    "header": {
+     "User-Agent": "okhttp/4.1.0"
+    }
+   }
+  },
+  {
+   "name": "m3u8嗅探",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "iqiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "yk",
+     "优 酷",
+     "mgtv",
+     "imgo",
+     "芒果"
+    ]
+   }
   },
   {
    "name": "-咸鱼-",
