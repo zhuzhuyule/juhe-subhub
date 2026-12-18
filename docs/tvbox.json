@@ -1,9 +1,9 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg",
  "sites": [
   {
    "key": "点我切源",
-   "name": "片单┃ <修复所有>",
+   "name": "片单┃ <Fix夸父AI瓜子看球>",
    "type": 3,
    "api": "csp_DouDouGuard",
    "indexs": 1,
@@ -38,15 +38,6 @@
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
    }
-  },
-  {
-   "key": "YGP",
-   "name": "🚀荐影┃预告片",
-   "type": 3,
-   "api": "csp_YGPGuard",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0
   },
   {
    "key": "alllive",
@@ -91,6 +82,15 @@
     "ratio": 1.597
    },
    "ext": {}
+  },
+  {
+   "key": "AiDj",
+   "name": "❤️AI剧┃弹幕",
+   "type": 3,
+   "api": "csp_AiDjGuard",
+   "quickSearch": 0,
+   "searchable": 1,
+   "changeable": 0
   },
   {
    "key": "seed",
@@ -277,21 +277,6 @@
    "changeable": 1
   },
   {
-   "key": "AiDj",
-   "name": "❤️AI剧┃弹幕",
-   "type": 3,
-   "api": "csp_AiDjGuard",
-   "ext": {
-    "type": "video",
-    "name": "短剧",
-    "danMu": false
-   },
-   "indexs": 0,
-   "quickSearch": 1,
-   "searchable": 1,
-   "changeable": 0
-  },
-  {
    "key": "新6V",
    "name": "🧲新6V┃磁力",
    "type": 3,
@@ -313,10 +298,10 @@
    "changeable": 1
   },
   {
-   "key": "看球",
-   "name": "⚽八八┃看球",
+   "key": "九五",
+   "name": "⚽九五┃看球",
    "type": 3,
-   "api": "csp_KanqiuGuard",
+   "api": "csp_K9580Guard",
    "timeout": 10,
    "searchable": 0,
    "changeable": 0,
@@ -3309,10 +3294,9 @@
  ],
  "lives": [
   {
-   "name": "综合",
+   "name": "Supprise",
    "type": 0,
-   "url": "http://193.123.86.190:14888/TV/iptv.php",
-   "ua": "bingcha/1.1 (mianfeifenxiang)",
+   "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
    "playerType": 2
   },
   {
@@ -3352,10 +3336,9 @@
    "playerType": 2
   },
   {
-   "name": "综合",
+   "name": "Supprise",
    "type": 0,
-   "url": "http://193.123.86.190:14888/TV/iptv.php",
-   "ua": "bingcha/1.1 (mianfeifenxiang)",
+   "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
    "playerType": 2
   },
   {
@@ -3433,18 +3416,18 @@
   {
    "name": "平台直播",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/0?v=1797538805",
+   "url": "http://124.71.19.220/live/1/0?v=1797625206",
    "playerType": 1
   },
   {
    "name": "Guovin",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/1?v=1797538805"
+   "url": "http://124.71.19.220/live/1/1?v=1797625206"
   },
   {
    "name": "港澳台",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/2?v=1797538805",
+   "url": "http://124.71.19.220/live/1/2?v=1797625206",
    "playerType": 1
   },
   {
