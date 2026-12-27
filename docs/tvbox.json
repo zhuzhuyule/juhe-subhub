@@ -619,7 +619,7 @@
   },
   {
    "key": "drpy_js_豆瓣",
-   "name": "🔥聚玩盒子4K",
+   "name": "🔥聚玩盒子4K-源失效多，建议官网换新",
    "type": 3,
    "api": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
    "ext": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/douban.js"
@@ -2025,45 +2025,35 @@
    "quickSearch": 1
   },
   {
-   "key": "drpy_js_虎牙直播",
-   "name": "🐯虎牙直播",
+   "key": "咕噜1080p.py",
+   "name": "咕噜1080",
    "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "http://xhztv.top/xhz/js/虎牙直播.js"
+   "api": "http://150.158.52.248/tgyglib/咕噜1080p.py"
   },
   {
-   "key": "drpy_js_斗鱼直播",
-   "name": "🐠斗鱼直播",
+   "key": "九合一版",
+   "name": "九合一版.py",
    "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "http://xhztv.top/xhz/js/斗鱼直播.js"
+   "api": "http://150.158.52.248/tgyglib/九合一版.py"
   },
   {
-   "key": "drpy_js_有声小说吧",
-   "name": "有声小说吧",
+   "key": "各种豆采集.py",
+   "name": "各种豆采集",
    "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "playerType": "2",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "http://xhztv.top/xhz/js/有声小说吧.js"
+   "api": "http://150.158.52.248/tgyglib/各种豆采集.py"
   },
   {
-   "key": "drpy_js_JRKAN直播",
-   "name": "JRKAN直播",
+   "key": "初见影视.py",
+   "name": "初见影视.py",
    "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy.min.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "http://xhztv.top/xhz/js/JRKAN直播.js"
+   "api": "http://150.158.52.248/tgyglib/初见影视.py"
+  },
+  {
+   "key": "4k-av",
+   "name": "💓‍4k-av",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py",
+   "jar": "http://oss4liview.moji.com/thd_file/2026/09/11/21bf5077bc286e074ee40ba1d527e814.jpg;md5;bd387114ab7a7078f8ae8f120c733907"
   },
   {
    "key": "csp_xml_非凡资源",
@@ -3014,6 +3004,18 @@
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/88看球.js"
   },
   {
+   "key": "drpy_js_JRKAN直播",
+   "name": "💥JRKAN直播(体育)",
+   "type": 3,
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JRKAN直播.js"
+  },
+  {
    "key": "drpy_js_抓饭体育",
    "name": "💥抓饭体育(体育)",
    "type": 3,
@@ -3416,18 +3418,18 @@
   {
    "name": "平台直播",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/0?v=1798315201",
+   "url": "http://124.71.19.220/live/1/0?v=1798402806",
    "playerType": 1
   },
   {
    "name": "Guovin",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/1?v=1798315201"
+   "url": "http://124.71.19.220/live/1/1?v=1798402806"
   },
   {
    "name": "港澳台",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/2?v=1798315201",
+   "url": "http://124.71.19.220/live/1/2?v=1798402806",
    "playerType": 1
   },
   {
@@ -3535,15 +3537,7 @@
    "timeout": 10,
    "ua": "okHttp/Mod-1.4.0.0"
   },
-  {
-   "name": "live",
-   "type": 0,
-   "url": "http://xhztv.top/xhz/live.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
+  {},
   {
    "name": "心魔",
    "type": 0,
@@ -5110,114 +5104,9 @@
    "url": "http://1.94.221.189:88/algorithm.php?url="
   },
   {
-   "name": "777",
-   "type": 0,
-   "url": "https://jx.777jiexi.com/player/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ],
-    "header": {
-     "User-Agent": "okhttp/4.1.0"
-    }
-   }
-  },
-  {
-   "name": "jsonplayer",
-   "type": 0,
-   "url": "https://jx.jsonplayer.com/player/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ],
-    "header": {
-     "User-Agent": "okhttp/4.1.0"
-    }
-   }
-  },
-  {
-   "name": "xmflv",
-   "type": 0,
-   "url": "https://jx.xmflv.com/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ]
-   }
-  },
-  {
-   "name": "剖云",
-   "type": 0,
-   "url": "https://www.pouyun.com/?url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "mgtv",
-     "芒果",
-     "letv",
-     "乐视",
-     "pptv",
-     "PPTV",
-     "sohu",
-     "bilibili",
-     "哔哩哔哩",
-     "哔哩"
-    ]
-   }
+   "name": "聚合",
+   "type": 3,
+   "url": "Web"
   },
   {
    "name": "测试",
@@ -6079,18 +5968,6 @@
   "ruyi1080",
   "ruyib1080",
   "QQ",
-  "BYGB",
-  "哔哩哔哩",
-  "哔哩",
-  "西瓜视频",
-  "奇艺视频",
-  "芒果视频",
-  "乐视视频",
-  "FY",
-  "fy",
-  "FeiYun",
-  "feiyun",
-  "飞云",
   "xinluan",
   "tgqp",
   "tkqp",
